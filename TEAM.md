@@ -44,4 +44,8 @@ Thêm một mục cho mỗi người trong bảng, kể cả nhóm trưởng. Gh
 
 - **Công việc đã làm:** Thiết kế Khối B gồm 5 chỉ số: `M1` cấp sản phẩm; `M2`–`M4` cấp workflow, trong đó `M2` là chỉ số rủi ro ưu tiên cao nhất và `M4` chặn trường hợp luồng mới chậm hơn viết tay; `M5` là đối chứng `W2`. Mỗi chỉ số có công thức, baseline (chưa đo, lấy từ `E#`), ngưỡng tạm, owner và hành động khi xấu. Viết quy tắc Tiếp tục/Sửa/Dừng cho mốc 30–60–90, thứ tự ưu tiên khi chỉ số trái chiều và điều kiện dừng ngay. Nối cột `M#` cho `A1`, `A2`. Soạn `report/decision-memo.md` khớp với dashboard.
 - **Minh chứng:** `report/dashboard-v2.md` (Mục 5.1, 5.2, cột chỉ số ở Khối A), `report/decision-memo.md`
-- **Điều đã học:** *(Đang cập nhật)*
+- **Điều đã học:**
+  - Đếm số lần mở ChatGPT không nói lên được việc Ban đã đổi cách làm hay chưa. Vì vậy `M3` đo số ca đi đúng luồng mới, và `M1`, `M2` đo chất lượng đầu ra.
+  - Khi các chỉ số trái chiều, phải quyết định trước chỉ số nào thắng. Mình đặt rủi ro sai thông tin tới sinh viên (`M2`) lên trên mức dùng. Nếu không đặt trước, rất dễ thấy "nhiều người dùng" rồi kết luận Tiếp tục.
+  - Chưa có baseline thì không được bịa số. Có thể đặt ngưỡng tạm, nhưng phải ghi rõ khi nào chốt lại và lấy dữ liệu ở đâu. Cũng vì vậy mà quyết định hợp lý lúc này là "Sửa", chưa phải "Tiếp tục".
+  - Thêm bước kiểm có thể làm luồng mới chậm hơn viết tay, và người dùng sẽ lại bỏ AI. Vì thế mình thêm `M4` và một workflow đối chứng (`M5`), để biết cải thiện đến từ can thiệp chứ không phải do mọi người quen tay hơn.
