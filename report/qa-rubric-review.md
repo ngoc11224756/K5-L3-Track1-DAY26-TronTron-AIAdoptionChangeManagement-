@@ -11,7 +11,7 @@
 | P1 · Khóa phạm vi | 8 | Đủ | 8 | 1 công cụ, 1 nhóm người dùng, 3 workflow rõ điểm bắt đầu/đầu ra/ngoài phạm vi. |
 | P2 · Mô tả triệu chứng | 7 | Đủ, có rủi ro | 3.5–7 | Có ai, bước nào, đơn vị quan sát. Rủi ro: "sửa lại phần lớn" ở 1.3 chưa dẫn tới định nghĩa "ca phải sửa lớn" ở 5.1; `W3` không có bước Trưởng ban duyệt nhưng triệu chứng nói Trưởng ban sửa (`F4`). |
 | C1 · Quét năm vùng | 5 | Đủ | 5 | Đủ 5 vùng, có đánh dấu "Chưa đủ dữ liệu". |
-| C2 · Nguyên nhân & bằng chứng | 12 | Một phần → Đủ | 6–12 | 2 nguyên nhân, có giải thích khác và cách loại trừ. Điểm yếu: `E2` là bằng chứng duy nhất "đã quan sát" nhưng chưa có bản ghi để kiểm (`F6`). |
+| C2 · Nguyên nhân & bằng chứng | 12 | Một phần | 6 | 2 nguyên nhân, có giải thích khác, tiêu chí xác nhận/bác bỏ. Đã chọn trung thực (`F6`): `E2` ghi "chưa có bản ghi", `A1`/`A2` là giả thuyết. Người chấm nhiều khả năng cho "Một phần"; muốn lên "Đủ" thì phải có dữ liệu thật từ `E1`/`E3`. |
 | C3 · Chọn framework | 8 | Đủ | 8 | Mollick và chuỗi kiểm soát tin cậy đều hiện ra thành bước cụ thể trong TO-BE (3.2, 3.3). |
 | T1 · Can thiệp & workflow | 10 | Đủ | 10 | AS-IS/TO-BE 3 workflow, gắn nhãn `(A1)`/`(A2)`, ranh giới người–AI, owner. Lệch nhỏ với `W2` đối chứng (`F3`). |
 | T2 · Kiểm soát & bàn giao | 8 | Đủ | 8 | Đã có SLA 24 giờ / 12 giờ, người nhận, đường lui, dừng khi lỗi nghiêm trọng. |
@@ -21,7 +21,7 @@
 | D3 · Luật quyết định | 8 | Đủ | 8 | Có thứ tự ưu tiên khi trái chiều, kỳ đo, cỡ mẫu tối thiểu, điều kiện dừng ngay, bảng 3 nhánh cho 3 mốc. |
 | M1 · Lập luận memo | 6 | Đủ, có rủi ro | 3–6 | Quyết định "Sửa" khớp 5.2. Memo nói `W2` giữ nguyên luồng, nhưng dashboard 3.2 lại đổi luồng `W2` (`F3`). |
 | M2 · Việc tiếp theo | 4 | Đủ | 4 | 5 việc, mỗi việc có người, hạn, cách kiểm. |
-| **Tổng** | **100** | | **≈ 82–100** | Sửa `F2`–`F6` (mỗi việc dưới 10 phút) thì gần như chắc ở mức trên. |
+| **Tổng** | **100** | | **≈ 82–94** | Sửa `F2`–`F5` (mỗi việc dưới 10 phút) thì gần như chắc ở mức trên. |
 
 ## 2. Phải sửa trước khi nộp
 
@@ -41,7 +41,7 @@
 | `F3` | 3.2 · dòng `W2` | Nhóm đã chọn `W2` làm đối chứng (`M5`, memo), nhưng 3.2 vẫn thiết kế TO-BE mới cho `W2`. Đổi luồng `W2` trong pilot thì mất mốc so sánh, và memo không khớp dashboard. | Thêm vào đầu ô TO-BE `W2`: *Trong pilot (ngày 0–60) `W2` giữ nguyên luồng hiện tại để làm đối chứng (`M5`), chỉ áp quy tắc khử định danh. Luồng dưới đây chỉ áp dụng từ ngày 61–90 nếu quyết định duy trì.* | Diệp |
 | `F4` | 1.3 · triệu chứng | (1) "phần lớn nội dung" chưa nối với định nghĩa đo; (2) `W3` không có Trưởng ban duyệt từng tin. | Thêm cuối câu triệu chứng: *"Phải sửa lớn" được định nghĩa ở 5.1. Với `W3`, lỗi được phát hiện khi Trưởng ban rà lại inbox hoặc khi sinh viên hỏi lại.* Thêm vào 1.2 một dòng: *`W2` là workflow đối chứng, giữ nguyên luồng trong pilot.* | Ngọc |
 | `F5` | 5.1 · `M5` | Ghi "theo `Q1`": mã này chỉ có trong tệp rà soát, xóa tệp rà soát thì người chấm không hiểu. | Đổi "(`W2` giữ nguyên luồng trong pilot, theo `Q1`)" thành "(`W2` giữ nguyên luồng trong pilot, xem 1.2)". | Nhài |
-| `F6` | 2.2 · `E2` | Hai nguyên nhân cùng dựa vào `E2` "đã quan sát" nhưng không có bản ghi. Đây là chỗ dễ mất 6 điểm nhất. | Thêm ngay dưới bảng 2.2 hai ghi chép ngắn đã ẩn danh, 3–4 dòng mỗi ca, theo **ca thật** nhóm đã thấy: *Ca `W1`: brief thiếu …; prompt đưa vào …; Trưởng ban sửa … (loại a/b/c).* *Ca `W3`: …* **Không được dựng ca giả.** Không nhớ đủ chi tiết thì đổi trạng thái `E2` thành "Đã quan sát, chưa có bản ghi" và giữ `A1`/`A2` ở mức giả thuyết có kế hoạch kiểm. | Hà Anh |
+| `F6` | 2.2 · `E2` | Hai nguyên nhân cùng dựa vào `E2` "đã quan sát" nhưng không có bản ghi. Đây là chỗ dễ mất 6 điểm nhất. | Thêm ngay dưới bảng 2.2 hai ghi chép ngắn đã ẩn danh, 3–4 dòng mỗi ca, theo **ca thật** nhóm đã thấy: *Ca `W1`: brief thiếu …; prompt đưa vào …; Trưởng ban sửa … (loại a/b/c).* *Ca `W3`: …* **Không được dựng ca giả.** Không nhớ đủ chi tiết thì đổi trạng thái `E2` thành "Đã quan sát, chưa có bản ghi" và giữ `A1`/`A2` ở mức giả thuyết có kế hoạch kiểm. | Hà Anh · **Đã sửa (cách 2):** `E2` = "Đã quan sát, chưa có bản ghi"; `A1`, `A2` ghi là giả thuyết, có tiêu chí xác nhận/bác bỏ (2.3); mốc ngày 30 thêm điều kiện `E1`/`E3` không bác bỏ; memo cập nhật theo. |
 
 ## 3. Trạng thái các điểm phản biện vòng 1–2
 
@@ -51,7 +51,7 @@
 | `Q2` | Định nghĩa "phải sửa lớn" | Đã có ở 5.1; 1.3 chưa dẫn tới → `F4` |
 | `Q3` | Khi nào ca `W3` hoàn tất | **Chưa sửa.** Có thể thêm vào 1.3: *ca `W3` kết thúc khi đã gửi trả lời và sinh viên không hỏi lại cùng thông tin trong 48 giờ, hoặc ca được chuyển cấp* (Ngọc) |
 | `Q4` | `W3` không có bước Trưởng ban duyệt | Chưa sửa → `F4` |
-| `Q5` | `E2` chưa có bản ghi | Chưa sửa → `F6` |
+| `Q5` | `E2` chưa có bản ghi | Đã xử lý theo cách 2 (`F6`) |
 | `Q6` | Ranh giới `A1` / `A2` | Đã xử lý: `A1` → `M1`, `A2` → `M2`, `M4` |
 | `Q7` | Quyết định nên là "Sửa" | Đã xử lý (5.2, memo) |
 | `R1`, `R2`, `R4` | Nối `A#`, ô Can thiệp, SLA | Đã sửa (Diệp) |

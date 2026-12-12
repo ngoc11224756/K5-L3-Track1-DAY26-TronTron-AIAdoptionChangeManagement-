@@ -10,10 +10,10 @@ Ban Truyền thông đã có ChatGPT và một số bạn đã dùng, nhưng cá
 
 | Mã | Nguyên nhân gốc | Bằng chứng hiện có | Trạng thái |
 |---|---|---|---|
-| `A1` | ChatGPT được dùng mà không có đầu vào chuẩn (mẫu brief, FAQ, hướng dẫn giọng văn). Brief thiếu trường thì AI tự điền. | `E2`: quan sát luồng làm việc, thấy prompt tự do, không có tài liệu nguồn chung | Đã quan sát (định tính) |
-| `A2` | Trưởng ban là lớp kiểm duy nhất, ở cuối luồng. Lỗi không quay lại người soạn hay vào mẫu, nên lặp lại. `W3` không có bước duyệt nên lỗi đi thẳng tới sinh viên. | `E2`: không có bước tự kiểm, không có nơi ghi lỗi | Đã quan sát (định tính) |
+| `A1` | ChatGPT được dùng mà không có đầu vào chuẩn (mẫu brief, FAQ, hướng dẫn giọng văn). Brief thiếu trường thì AI tự điền. | `E2`: quan sát luồng làm việc, thấy prompt tự do, không có tài liệu nguồn chung | **Giả thuyết.** Đã quan sát, chưa có bản ghi; kiểm bằng `E1`, `E3` trước 26/12/2026 |
+| `A2` | Trưởng ban là lớp kiểm duy nhất, ở cuối luồng. Lỗi không quay lại người soạn hay vào mẫu, nên lặp lại. `W3` không có bước duyệt nên lỗi đi thẳng tới sinh viên. | `E2`: không có bước tự kiểm, không có nơi ghi lỗi | **Giả thuyết.** Đã quan sát, chưa có bản ghi; kiểm bằng `E1`, `E3` trước 26/12/2026 |
 
-Hai phép đo định lượng còn thiếu: `E1` (so bản nháp AI với bản duyệt, phân loại lỗi) và `E3` (đếm ca phải đính chính). Nhóm chưa có con số nào và **không dùng số ước lượng thay cho số đo**.
+Hai phép đo định lượng còn thiếu: `E1` (so bản nháp AI với bản duyệt, phân loại lỗi) và `E3` (đếm ca phải đính chính). Nhóm chưa có con số nào và **không dùng số ước lượng thay cho số đo**. `E2` là quan sát trực tiếp nhưng không được ghi lại lúc xảy ra, nên `A1`, `A2` mới là **giả thuyết có căn cứ định tính**. Tiêu chí xác nhận/bác bỏ ghi ở Mục 2.3 dashboard. Nếu `E1`, `E3` bác bỏ một nguyên nhân, nhóm chẩn đoán lại trước khi pilot.
 
 Khung phân tích: **Mollick** để tách việc người giữ (dữ kiện sự kiện) với việc giao AI (viết nháp), và **chuỗi kiểm soát tin cậy** để thêm lớp kiểm trước và sau khi AI tạo đầu ra. ADKAR chưa dùng vì chưa có dữ liệu để chấm.
 
