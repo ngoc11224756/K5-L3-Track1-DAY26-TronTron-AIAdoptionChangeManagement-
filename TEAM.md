@@ -32,8 +32,8 @@ Thêm một mục cho mỗi người trong bảng, kể cả nhóm trưởng. Gh
 
 ### HoangMinhDiep-2A202603764
 
-- **Công việc đã làm:** *(Đang cập nhật)*
-- **Minh chứng:** *(Đang cập nhật)*
+- **Công việc đã làm:** Thiết kế đề xuất AS-IS/TO-BE cho W1–W3, phân công người–AI, kiểm soát và bàn giao; xây dựng lộ trình 30–60–90 ngày. Bản đề xuất chờ đối chiếu với bằng chứng chẩn đoán và ngưỡng đo của nhóm.
+- **Minh chứng:** `report/dashboard-v2.md` (Mục 3)
 - **Điều đã học:** *(Đang cập nhật)*
 
 ### PhungThiNhai-2A202603725
