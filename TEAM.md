@@ -20,9 +20,12 @@ Thêm một mục cho mỗi người trong bảng, kể cả nhóm trưởng. Gh
 
 ### PhamThiHongNgoc-2A202603602
 
-- **Công việc đã làm:** Khởi tạo phân công nhóm, cập nhật `TEAM.md` và điều phối tiến độ nhóm. *(Sẽ bổ sung chi tiết sau khi hoàn thành sản phẩm)*
-- **Minh chứng:** `TEAM.md`
-- **Điều đã học:** *(Đang cập nhật)*
+- **Công việc đã làm:** Fork repo và thiết lập cấu trúc làm việc chung; phân công 4 vai trò và điều phối tiến độ nhóm theo mốc 120 phút; chủ trì khóa phạm vi (chọn 1 công cụ AI, 1 nhóm người dùng, 3 workflow `W1`–`W3`, triệu chứng, đơn vị quan sát và quy tắc loại trừ) và khởi tạo khung `report/dashboard-v2.md`; rà soát lại phần Phạm vi theo phản biện QA (`F4`, `Q3`) để nối khớp với Mục 5.1 và vai trò đối chứng của `W2`; cập nhật liên kết sản phẩm ở `README.md` và kiểm tra hồ sơ trước khi nộp.
+- **Minh chứng:** `TEAM.md`, `README.md`, `report/dashboard-v2.md` (Mục 1.1–1.3), lịch sử commit trên nhánh `main` (`ecc7917`, `4d68851` và commit hoàn thiện hồ sơ).
+- **Điều đã học:**
+  - Khóa phạm vi hẹp ngay từ đầu (1 công cụ, 1 nhóm người dùng, 3 workflow có điểm bắt đầu/kết thúc riêng) quyết định chất lượng toàn bài; nếu để phạm vi quá rộng, các bước chẩn đoán và đo lường phía sau sẽ bị loãng và không thể đo lại.
+  - Mô tả triệu chứng không chỉ dừng ở lời kể cảm tính ("sửa phần lớn") mà phải gắn với đơn vị quan sát, điều kiện kết thúc ca (như mốc 48 giờ với `W3`) và khớp chặt với định nghĩa chỉ số ở Khối B.
+  - Phản biện chéo giữa các vai trò (Điều phối – QA – Workflow – Đo lường) giúp phát hiện sớm các điểm lệch giữa các phần (như vai trò đối chứng của `W2` hay bước duyệt ở `W3`) trước khi chốt quyết định.
 
 ### TranThiHaAnh-2A202603887
 
@@ -45,6 +48,10 @@ Thêm một mục cho mỗi người trong bảng, kể cả nhóm trưởng. Gh
 
 ### PhungThiNhai-2A202603725
 
-- **Công việc đã làm:** *(Đang cập nhật)*
-- **Minh chứng:** *(Đang cập nhật)*
-- **Điều đã học:** *(Đang cập nhật)*
+- **Công việc đã làm:** Thiết kế Khối B gồm 5 chỉ số: `M1` cấp sản phẩm; `M2`–`M4` cấp workflow, trong đó `M2` là chỉ số rủi ro ưu tiên cao nhất và `M4` chặn trường hợp luồng mới chậm hơn viết tay; `M5` là đối chứng `W2`. Mỗi chỉ số có công thức, baseline (chưa đo, lấy từ `E#`), ngưỡng tạm, owner và hành động khi xấu. Viết quy tắc Tiếp tục/Sửa/Dừng cho mốc 30–60–90, thứ tự ưu tiên khi chỉ số trái chiều và điều kiện dừng ngay. Nối cột `M#` cho `A1`, `A2`. Soạn `report/decision-memo.md` khớp với dashboard.
+- **Minh chứng:** `report/dashboard-v2.md` (Mục 5.1, 5.2, cột chỉ số ở Khối A), `report/decision-memo.md`
+- **Điều đã học:**
+  - Đếm số lần mở ChatGPT không nói lên được việc Ban đã đổi cách làm hay chưa. Vì vậy `M3` đo số ca đi đúng luồng mới, và `M1`, `M2` đo chất lượng đầu ra.
+  - Khi các chỉ số trái chiều, phải quyết định trước chỉ số nào thắng. Mình đặt rủi ro sai thông tin tới sinh viên (`M2`) lên trên mức dùng. Nếu không đặt trước, rất dễ thấy "nhiều người dùng" rồi kết luận Tiếp tục.
+  - Chưa có baseline thì không được bịa số. Có thể đặt ngưỡng tạm, nhưng phải ghi rõ khi nào chốt lại và lấy dữ liệu ở đâu. Cũng vì vậy mà quyết định hợp lý lúc này là "Sửa", chưa phải "Tiếp tục".
+  - Thêm bước kiểm có thể làm luồng mới chậm hơn viết tay, và người dùng sẽ lại bỏ AI. Vì thế mình thêm `M4` và một workflow đối chứng (`M5`), để biết cải thiện đến từ can thiệp chứ không phải do mọi người quen tay hơn.
