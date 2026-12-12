@@ -1,94 +1,75 @@
 # Rà rubric & phản biện · Nhóm TronTron
 
-**Người rà:** Trần Thị Hà Anh (Bằng chứng & QA) · **Bản rà:** vòng 2, sau khi Diệp đẩy Mục 3 (vòng 1: khi mới xong Mục 1–2) · **Tệp đối chiếu:** `report/dashboard-v2.md`, `TEAM.md`, `RUBRIC.md`, `RULES.md`
+**Người rà:** Trần Thị Hà Anh (Bằng chứng & QA) · **Bản rà:** vòng 3 (cuối), sau khi đủ Mục 1–5, memo và `TEAM.md` · **Đối chiếu:** `RUBRIC.md`, `RULES.md`, `SUBMISSION.md` · Vòng 1–2 xem lịch sử commit của tệp này.
 
-> Tệp nội bộ để nhóm sửa bài. Trước khi nộp, nhóm trưởng quyết định giữ (làm minh chứng quy trình QA) hay xóa.
+> Tệp nội bộ để nhóm sửa bài. Trước khi nộp, nhóm trưởng quyết định giữ (làm minh chứng quy trình QA) hay xóa. Nếu xóa, sửa trước mục `F5` để dashboard không còn nhắc tới mã `Q1`.
 
 ## 1. Chấm thử theo rubric
 
-| Tiêu chí | Điểm tối đa | Mức hiện tại | Ước tính | Lý do / việc cần làm để lên "Đủ" | Người sửa |
-|---|---:|---|---:|---|---|
-| P1 · Khóa phạm vi | 8 | Đủ | 8 | Đủ công cụ, nhóm người dùng, 3 workflow có điểm bắt đầu/đầu ra. Rủi ro: `W2` không có triệu chứng, nguyên nhân hay chỉ số nào (xem phản biện `Q1`). | Ngọc |
-| P2 · Mô tả triệu chứng | 7 | Đủ, có rủi ro | 7 | "Sửa lại phần lớn nội dung" chưa có định nghĩa đo được (`Q2`). | Ngọc + Nhài |
-| C1 · Quét năm vùng | 5 | Đủ | 5 | Có cả 5 vùng và đánh dấu "Chưa đủ dữ liệu". | — |
-| C2 · Nguyên nhân & bằng chứng | 12 | Một phần → Đủ | 6–12 | Bằng chứng duy nhất đã có là `E2` (định tính), lại chưa ghi theo mẫu. Người chấm có thể cho "Một phần" (`Q5`). | Hà Anh |
-| C3 · Chọn framework | 8 | Đủ | 8 | Mục 3.3 đã dùng Just Me / Delegated và kiểm soát trước–trong–sau đúng như 2.4. | — |
-| T1 · Can thiệp & workflow | 10 | Một phần → Đủ | 5–10 | Có AS-IS/TO-BE cả 3 workflow, ranh giới người–AI, owner. Thiếu liên kết tường minh từ bước TO-BE tới `A1`/`A2`; cột Can thiệp ở Khối A còn trống (`R1`, `R2`). | Diệp |
-| T2 · Kiểm soát & bàn giao | 8 | Một phần → Đủ | 4–8 | Có xác minh, người nhận, đường lui, dừng khi lỗi nghiêm trọng. Thiếu hạn phản hồi cụ thể ("trong ca trực" chưa định nghĩa; BTC trả lời brief trong bao lâu; sinh viên chờ tối đa bao lâu) (`R4`). | Diệp |
-| T3 · Lộ trình 30–60–90 | 7 | Đủ, có rủi ro | 3.5–7 | Đủ việc, người, điều kiện, hành động nếu không qua. Điều kiện qua mốc 60/90 mới trỏ tới "ngưỡng do Nhài thiết lập"; khi Khối B xong phải thay bằng mã `M#` cụ thể (`R6`). | Diệp + Nhài |
-| D1 · Hai cấp chỉ số | 5 | Chưa có | 0 | Khối B trống; cột `M#` của `A1`, `A2` trống. | Nhài |
-| D2 · Khả năng đo lại | 12 | Chưa có | 0 | Khối B trống. | Nhài |
-| D3 · Luật quyết định | 8 | Chưa có | 0 | Mục 5.2 trống. | Nhài |
-| M1 · Lập luận trong memo | 6 | Chưa có | 0 | Chưa có `report/decision-memo.md`. | Nhài |
-| M2 · Việc tiếp theo | 4 | Chưa có | 0 | Như trên. | Nhài |
-| **Tổng** | **100** | | **≈ 47–65** | Còn 35 điểm ở Khối B và memo chưa có; Mục 3 sửa `R1`–`R6` là lên gần tối đa. | |
+| Tiêu chí | Điểm | Mức | Ước tính | Căn cứ / chỗ còn hở |
+|---|---:|---|---:|---|
+| P1 · Khóa phạm vi | 8 | Đủ | 8 | 1 công cụ, 1 nhóm người dùng, 3 workflow rõ điểm bắt đầu/đầu ra/ngoài phạm vi. |
+| P2 · Mô tả triệu chứng | 7 | Đủ, có rủi ro | 3.5–7 | Có ai, bước nào, đơn vị quan sát. Rủi ro: "sửa lại phần lớn" ở 1.3 chưa dẫn tới định nghĩa "ca phải sửa lớn" ở 5.1; `W3` không có bước Trưởng ban duyệt nhưng triệu chứng nói Trưởng ban sửa (`F4`). |
+| C1 · Quét năm vùng | 5 | Đủ | 5 | Đủ 5 vùng, có đánh dấu "Chưa đủ dữ liệu". |
+| C2 · Nguyên nhân & bằng chứng | 12 | Một phần → Đủ | 6–12 | 2 nguyên nhân, có giải thích khác và cách loại trừ. Điểm yếu: `E2` là bằng chứng duy nhất "đã quan sát" nhưng chưa có bản ghi để kiểm (`F6`). |
+| C3 · Chọn framework | 8 | Đủ | 8 | Mollick và chuỗi kiểm soát tin cậy đều hiện ra thành bước cụ thể trong TO-BE (3.2, 3.3). |
+| T1 · Can thiệp & workflow | 10 | Đủ | 10 | AS-IS/TO-BE 3 workflow, gắn nhãn `(A1)`/`(A2)`, ranh giới người–AI, owner. Lệch nhỏ với `W2` đối chứng (`F3`). |
+| T2 · Kiểm soát & bàn giao | 8 | Đủ | 8 | Đã có SLA 24 giờ / 12 giờ, người nhận, đường lui, dừng khi lỗi nghiêm trọng. |
+| T3 · Lộ trình 30–60–90 | 7 | Một phần → Đủ | 3.5–7 | Đủ việc, người, nhánh "không qua". Điều kiện qua mốc 60/90 vẫn ghi "ngưỡng do Nhài thiết lập" thay vì mã `M#`; câu cuối Mục 3 nói "sẽ nối sau khi Nhài hoàn tất", trong khi Khối B đã xong (`F2`). |
+| D1 · Hai cấp chỉ số | 5 | Đủ | 5 | `M1` sản phẩm; `M2`–`M5` workflow; `A1`, `A2` đều nối `M#`. |
+| D2 · Khả năng đo lại | 12 | Đủ | 12 | Mỗi dòng có công thức, đơn vị, baseline "chưa đo" kèm nguồn `E#`, target, dữ liệu, owner, hành động. |
+| D3 · Luật quyết định | 8 | Đủ | 8 | Có thứ tự ưu tiên khi trái chiều, kỳ đo, cỡ mẫu tối thiểu, điều kiện dừng ngay, bảng 3 nhánh cho 3 mốc. |
+| M1 · Lập luận memo | 6 | Đủ, có rủi ro | 3–6 | Quyết định "Sửa" khớp 5.2. Memo nói `W2` giữ nguyên luồng, nhưng dashboard 3.2 lại đổi luồng `W2` (`F3`). |
+| M2 · Việc tiếp theo | 4 | Đủ | 4 | 5 việc, mỗi việc có người, hạn, cách kiểm. |
+| **Tổng** | **100** | | **≈ 82–100** | Sửa `F2`–`F6` (mỗi việc dưới 10 phút) thì gần như chắc ở mức trên. |
 
-**Hồ sơ nộp (không tính điểm nhưng bắt buộc):**
-- [ ] `README.md` của fork vẫn là README đề bài, **chưa có link** tới `report/dashboard-v2.md` và `report/decision-memo.md` (SUBMISSION mục 2). — *Ngọc*
-- [ ] `TEAM.md`: mục INDIVIDUAL của Ngọc, Diệp, Nhài còn "Đang cập nhật". — *từng người*
-- [ ] Dòng "Cập nhật lần đầu" ở đầu dashboard chưa có ngày; khi xong nên đổi thành ngày cập nhật cuối. — *Ngọc*
-- [ ] Memo phải có **ghi chú dùng AI** ở cuối (RULES: dùng vào việc gì, giữ/sửa gì, kiểm lại thế nào). Nhóm đã dùng AI để soạn nháp Mục 2, nên mục này bắt buộc. — *Nhài, Hà Anh cung cấp nội dung cho phần Mục 2*
+## 2. Phải sửa trước khi nộp
 
-## 2. Phản biện nội dung đã có
+### Hồ sơ nộp: thiếu là không hợp lệ
 
-| Mã | Vị trí | Vấn đề | Đề xuất |
+| Mã | Việc | Người | Trạng thái |
 |---|---|---|---|
-| `Q1` | 1.2 · `W2` | `W2` (tóm tắt biên bản họp) nằm trong phạm vi nhưng triệu chứng chỉ nói `W1`, `W3`, Khối A cũng không có dòng nào cho `W2`. Người chấm sẽ hỏi: `W2` vào phạm vi để làm gì? | **Chọn một:** (a) ghi rõ `W2` là *workflow đối chứng*, hiện không thấy triệu chứng và chỉ dùng để so sánh mức sửa; hoặc (b) chuyển `W2` sang "ngoài phạm vi vòng này". Nhóm nên chọn (a) nếu thực tế `W2` ổn, vì như vậy củng cố `A1`: notes họp là đầu vào đủ, nên AI ít sai. |
-| `Q2` | 1.3 · triệu chứng | "Sửa lại phần lớn nội dung" chưa đo được. Nếu Khối B dùng một định nghĩa khác, triệu chứng và chỉ số sẽ lệch nhau. | Thống nhất một định nghĩa dùng chung cho 1.3, `E1` và chỉ số của Nhài, ví dụ: *ca "phải sửa lớn" = bản duyệt có ≥ 1 lỗi loại (a), (b) hoặc (c) theo phân loại `E1`*. Không cần đếm câu hay %. |
-| `Q3` | 1.3 · đơn vị quan sát | "1 lượt hội thoại hỏi đáp hoàn chỉnh" (`W3`) chưa nói khi nào thì coi là hoàn chỉnh. | Thêm: *kết thúc khi đã gửi câu trả lời và sinh viên không hỏi lại về cùng thông tin trong 48 giờ, hoặc ca được chuyển cấp*. Mốc này cũng là điểm đo "phải đính chính" cho `E3`. |
-| `Q4` | 1.2 · `W3` | `W3` không có bước Trưởng ban duyệt từng tin, nhưng triệu chứng lại nói "Trưởng ban phải sửa lại" cho cả `W1` và `W3`. | Viết lại cho `W3`: *lỗi ở `W3` được phát hiện khi Trưởng ban rà lại inbox hoặc khi sinh viên hỏi lại*. Câu này khớp với `A2` (lỗi đi thẳng tới sinh viên). |
-| `Q5` | 2.2 · `E2` | `E2` là bằng chứng duy nhất được ghi "Đã quan sát", nhưng chưa có bản ghi nào để người chấm kiểm. Hai nguyên nhân đều dựa vào nó. | Trước khi nộp, ghi **1 ca `W1` + 1 ca `W3`** thành vài dòng tóm tắt đã ẩn danh ngay dưới bảng 2.2 (bước, công cụ, prompt đưa vào gì, chỗ bị sửa). Nếu không kịp, giữ "Đã quan sát" nhưng ghi rõ "chưa có bản ghi" để không bị coi là khẳng định quá mức. |
-| `Q6` | 2.3 · `A1` vs `A2` | Hai nguyên nhân có phần chồng nhau: nếu `A1` được sửa (có đầu vào chuẩn) thì lỗi giảm, và `A2` có thể không còn quan trọng. | Giữ cả hai nhưng nói rõ ranh giới: `A1` giảm *số lỗi sinh ra*, `A2` đảm bảo *lỗi còn lại bị chặn trước khi tới sinh viên và không lặp lại*. Mỗi cái phải có chỉ số riêng (xem 3.2). |
-| `Q7` | Toàn bài | Cả bài chưa có một con số đo nào. Điều này đúng quy định (không bịa số), nhưng quyết định cuối sẽ chỉ là **có điều kiện**. | Memo nên kết luận **"Sửa"** (pilot có điều kiện), không kết luận "Tiếp tục": chưa có baseline thì không thể nói AI đang tạo giá trị. Ghi rõ mốc đo lại. |
+| `F1a` | `README.md` của fork vẫn là README đề bài. Thêm link tới `report/dashboard-v2.md` và `report/decision-memo.md` ở đầu tệp (SUBMISSION mục 2). | Ngọc | ☐ |
+| `F1b` | `TEAM.md`: "Điều đã học" của **Ngọc** và **Diệp** còn "Đang cập nhật". "Công việc đã làm" của Ngọc còn câu "Sẽ bổ sung chi tiết". Mục của Diệp còn ghi "chờ đối chiếu với bằng chứng chẩn đoán và ngưỡng đo", trong khi việc này đã làm xong (sửa `R1`, `R2`, `R4`). | Ngọc, Diệp | ☐ |
+| `F1c` | Dòng đầu dashboard "Cập nhật lần đầu: Khóa phạm vi (Nhiệm vụ 1)" → đổi thành ngày cập nhật cuối, ví dụ *Cập nhật cuối: 12/12/2026*. | Ngọc | ☐ |
 
-## 2b. Phản biện Mục 3 (Diệp) — vòng 2
+### Nội dung: ảnh hưởng điểm
 
-**Điểm mạnh:** TO-BE có đủ 3 workflow; 3.3 tách rõ Just Me / Delegated và cấm AI quyết định sự thật, người nhận việc, hạn chót; có tuyến chuyển cấp kèm nội dung bàn giao; có quy tắc khử định danh; lộ trình mỗi mốc đều có nhánh "nếu không qua"; ghi rõ chưa có số thì là "chưa đo". Phần này gần như đủ cho T1–T3.
-
-| Mã | Vị trí | Vấn đề | Đề xuất |
-|---|---|---|---|
-| `R1` | Đầu Mục 3 | Câu "cần đối chiếu với A1/A2 sau khi Hà Anh hoàn tất chẩn đoán" đã lỗi thời; trong cả Mục 3 không có chỗ nào nhắc `A1`/`A2`. T1 chấm "bước thay đổi giải quyết nguyên nhân", người chấm phải tự nối. | Xóa câu đó, thay bằng một dòng nối: *Bước mẫu brief + nguồn đã xác nhận + `[CẦN XÁC NHẬN]` xử lý `A1`; checklist tự kiểm của người soạn + rà mẫu và nhật ký lỗi xử lý `A2`.* Có thể gắn nhãn `(A1)`, `(A2)` ngay trong ô TO-BE của `W1`, `W3`. |
-| `R2` | Khối A · cột Can thiệp | Hai ô "Can thiệp" vẫn trống. Rubric C2/C3/T1/D1 đều chấm ở Khối A. | Gợi ý điền (Diệp sửa theo ý mình): **`A1`:** *Mẫu brief bắt buộc + FAQ/giọng văn đã duyệt làm đầu vào duy nhất cho ChatGPT; thiếu trường thì trả BTC. Owner: Diệp + Trưởng ban. Xong khi: mẫu brief, FAQ, hướng dẫn giọng văn được Trưởng ban duyệt và dùng ở 100% ca pilot.* **`A2`:** *Checklist tự kiểm trước khi gửi duyệt; nhật ký lỗi (loại a/b/c/d) do Trưởng ban ghi, mẫu/prompt cập nhật sau mỗi đợt sự kiện. Owner: Trưởng ban + Hà Anh (QA). Xong khi: mọi ca pilot có checklist và lỗi được ghi; có ít nhất 1 lần cập nhật mẫu từ nhật ký lỗi.* |
-| `R3` | 3.3 · "Kiểm tra sau khi dùng" | `A2` nói lỗi **không quay lại người soạn và mẫu**. Mục 3.3 có ghi lỗi và cập nhật *tài liệu nguồn*, nhưng chưa có bước đưa lỗi về *mẫu prompt/hướng dẫn giọng văn* và báo lại người soạn. Thiếu bước này thì lỗi giọng văn (loại c) vẫn lặp. | Thêm một câu: *Sau mỗi đợt sự kiện, Trưởng ban + đầu mối QA tổng hợp nhật ký lỗi, cập nhật mẫu prompt/hướng dẫn giọng văn và gửi lại nhóm soạn.* Lộ trình 0–30 nên thêm việc soạn **hướng dẫn giọng văn + 2–3 bài mẫu** (hiện chỉ có mẫu brief, mẫu tóm tắt, FAQ). |
-| `R4` | 3.3 · ca ngoại lệ; 3.2 · `W1`, `W3` | Thiếu hạn cụ thể: "xác nhận trong ca trực" (CLB sinh viên không có ca trực rõ); BTC phải trả lời brief thiếu trong bao lâu; quá hạn mà sắp tới giờ đăng thì sao; sinh viên hỏi inbox phải chờ tối đa bao lâu. | Đặt mốc dễ làm, ví dụ: *BTC bổ sung brief trong 24 giờ, quá hạn thì Trưởng ban quyết định lùi lịch đăng hoặc đăng bản không có chi tiết chưa xác nhận; inbox cần chuyển cấp thì gửi ngay câu "CLB đang xác nhận, sẽ phản hồi trong 24 giờ", người nhận xác nhận tiếp nhận trong 12 giờ.* Con số do nhóm chốt theo thực tế, nhưng phải có số. |
-| `R5` | 3.2 · `W2` | `W2` có TO-BE đầy đủ nhưng không có nguyên nhân hay chỉ số nào (trùng `Q1`). Nếu chọn `W2` làm workflow đối chứng thì *không được* đổi luồng `W2` trong pilot, vì sẽ mất mốc so sánh. | Nhóm chốt `Q1` trước. Nếu `W2` là đối chứng: ghi "`W2` giữ nguyên trong pilot, chỉ áp quy tắc khử định danh" và chuyển TO-BE `W2` sang mốc 61–90. Nếu bỏ `W2`: xóa dòng. |
-| `R6` | 3.4 · điều kiện qua mốc | Mốc 60 và 90 viết "ngưỡng do Nhài thiết lập", "target đã chốt", "phạm vi pilot nhỏ". Người chấm không đối chiếu được. | Khi Khối B có `M#`: thay bằng điều kiện cụ thể (ví dụ *`M2` không tăng so với baseline và không có ca sai thông tin nghiêm trọng*). Phạm vi pilot ghi rõ: *`W1` + `W3` của 1 đợt sự kiện*. Mốc 0–30 dẫn thẳng tới `E1`, `E3` khi nói lấy baseline. |
-| `R7` | 3.1 + 3.2 | TO-BE thêm khá nhiều bước kiểm cho người soạn (đối chiếu từng dữ kiện, checklist, lưu dấu vết). Rủi ro: luồng mới **chậm hơn viết tay**, người soạn lại bỏ AI (đúng triệu chứng ban đầu). | Nhài nên có một chỉ số kiểm soát cho chuyện này (thời gian hoặc số vòng sửa/ca, hoặc tỷ lệ ca bỏ luồng mới). Diệp có thể ghi nhật ký dấu vết là một dòng trong bảng tính chung, không phải biểu mẫu riêng. |
-| `R8` | 3.1 · dấu vết ca | "Mỗi ca lưu dấu vết…" chưa nói lưu ở đâu và ai giữ. Đây chính là nguồn dữ liệu cho Khối B. | Ghi: *1 bảng tính chung của Ban, Hà Anh giữ, chỉ chứa mã ca và loại lỗi, không chứa nội dung inbox.* Nhài dẫn cột "Dữ liệu đo" về bảng này. |
-| `R9` | 3.2 · `W1` | Mẫu brief TO-BE có 6 trường (thêm tiêu đề, người xác nhận nguồn), còn `E1` và 1.2 dùng 4 trường. | Giữ 4 trường *dữ kiện* để đo baseline từ brief cũ; 2 trường còn lại là trường *quy trình*, chỉ bắt đầu từ pilot. Hà Anh sẽ ghi chú điều này ở `E1`. |
-
-## 3. Yêu cầu cho phần còn lại (để đạt "Đủ")
-
-### 3.1 Mục 3 · Diệp (T1, T2, T3 — 25 điểm)
-
-Đã có phần lớn yêu cầu vòng 1. Còn lại: `R1`–`R6` ở mục 2b. Ưu tiên `R1`, `R2`, `R4` vì ảnh hưởng điểm trực tiếp.
-
-### 3.2 Khối B · Nhài (D1, D2, D3 — 25 điểm)
-
-Gợi ý khung chỉ số. Mọi baseline đều để **"Chưa đo — lấy từ `E#`"**, không điền số:
-
-| Gợi ý | Cấp | Nối với | Ý chính | Baseline lấy từ |
+| Mã | Vị trí | Vấn đề | Cách sửa | Người |
 |---|---|---|---|---|
-| `M1` | Sản phẩm | `A1` | Tỷ lệ bản nháp AI **không** có lỗi (a)(b)(c) khi tới Trưởng ban | `E1` |
-| `M2` | Workflow | `A2` | Tỷ lệ ca `W1` + `W3` phải đính chính sau khi đăng/gửi | `E3` |
-| `M3` | Workflow | `A1`, `A2` | Tỷ lệ ca trong phạm vi đi đúng luồng TO-BE (có mẫu brief + tự kiểm) — đo *adoption*, không phải số lần mở ChatGPT | Bắt đầu đo từ mốc 30 |
-| `M4` (tùy chọn) | Workflow | `A2` | Số lỗi cùng loại lặp lại giữa hai kỳ đo, lấy từ nhật ký lỗi | Nhật ký lỗi |
+| `F2` | 3.4 + câu in nghiêng cuối Mục 3 | Điều kiện qua mốc 60/90 chưa trỏ tới `M#`; câu "sẽ được nối với `M#` sau khi Nhài hoàn tất Khối B" đã lỗi thời. | Mốc 60: *đạt nhánh "Tiếp tục" ngày 60 ở bảng 5.2 (`M2` ≤ baseline, 0 ca nghiêm trọng, `M1` ≥ 60%, `M3` ≥ 70%, `M4` ≤ baseline)*. Mốc 90: *đạt nhánh "Tiếp tục" ngày 90 ở 5.2*. "Phạm vi pilot nhỏ" → *`W1` + `W3` của 1 đợt sự kiện*. Thay câu in nghiêng bằng: *Ngưỡng và quy tắc quyết định: xem 5.1–5.2.* | Diệp |
+| `F3` | 3.2 · dòng `W2` | Nhóm đã chọn `W2` làm đối chứng (`M5`, memo), nhưng 3.2 vẫn thiết kế TO-BE mới cho `W2`. Đổi luồng `W2` trong pilot thì mất mốc so sánh, và memo không khớp dashboard. | Thêm vào đầu ô TO-BE `W2`: *Trong pilot (ngày 0–60) `W2` giữ nguyên luồng hiện tại để làm đối chứng (`M5`), chỉ áp quy tắc khử định danh. Luồng dưới đây chỉ áp dụng từ ngày 61–90 nếu quyết định duy trì.* | Diệp |
+| `F4` | 1.3 · triệu chứng | (1) "phần lớn nội dung" chưa nối với định nghĩa đo; (2) `W3` không có Trưởng ban duyệt từng tin. | Thêm cuối câu triệu chứng: *"Phải sửa lớn" được định nghĩa ở 5.1. Với `W3`, lỗi được phát hiện khi Trưởng ban rà lại inbox hoặc khi sinh viên hỏi lại.* Thêm vào 1.2 một dòng: *`W2` là workflow đối chứng, giữ nguyên luồng trong pilot.* | Ngọc |
+| `F5` | 5.1 · `M5` | Ghi "theo `Q1`": mã này chỉ có trong tệp rà soát, xóa tệp rà soát thì người chấm không hiểu. | Đổi "(`W2` giữ nguyên luồng trong pilot, theo `Q1`)" thành "(`W2` giữ nguyên luồng trong pilot, xem 1.2)". | Nhài |
+| `F6` | 2.2 · `E2` | Hai nguyên nhân cùng dựa vào `E2` "đã quan sát" nhưng không có bản ghi. Đây là chỗ dễ mất 6 điểm nhất. | Thêm ngay dưới bảng 2.2 hai ghi chép ngắn đã ẩn danh, 3–4 dòng mỗi ca, theo **ca thật** nhóm đã thấy: *Ca `W1`: brief thiếu …; prompt đưa vào …; Trưởng ban sửa … (loại a/b/c).* *Ca `W3`: …* **Không được dựng ca giả.** Không nhớ đủ chi tiết thì đổi trạng thái `E2` thành "Đã quan sát, chưa có bản ghi" và giữ `A1`/`A2` ở mức giả thuyết có kế hoạch kiểm. | Hà Anh |
 
-- **D3 — quy tắc ưu tiên khi chỉ số trái chiều:** `M2` (sai thông tin tới sinh viên) **ưu tiên hơn** `M3` (mức dùng). Ví dụ: nhiều người dùng luồng mới nhưng ca đính chính tăng → **Sửa/Dừng**, không phải Tiếp tục. Ghi rõ một sự cố đủ để dừng ngay (ví dụ: sai thông tin sự kiện chính thức tới sinh viên do AI tự thêm).
-- **Kỳ đo:** theo từng đợt sự kiện hoặc 2 tuần. Ghi cỡ mẫu tối thiểu trước khi được kết luận.
-- Thêm một chỉ số chặn rủi ro "luồng mới chậm hơn viết tay" (`R7`), và dẫn cột "Dữ liệu đo" về bảng dấu vết ca (`R8`).
-- Sau khi có `M#`, báo Diệp để thay điều kiện qua mốc ở 3.4 (`R6`).
+## 3. Trạng thái các điểm phản biện vòng 1–2
 
-### 3.3 Memo · Nhài (M1, M2 — 10 điểm)
+| Mã | Nội dung | Trạng thái |
+|---|---|---|
+| `Q1` | Vai trò `W2` | Đã chốt (đối chứng, `M5`). Còn lệch ở 3.2 và 1.2 → `F3`, `F4` |
+| `Q2` | Định nghĩa "phải sửa lớn" | Đã có ở 5.1; 1.3 chưa dẫn tới → `F4` |
+| `Q3` | Khi nào ca `W3` hoàn tất | **Chưa sửa.** Có thể thêm vào 1.3: *ca `W3` kết thúc khi đã gửi trả lời và sinh viên không hỏi lại cùng thông tin trong 48 giờ, hoặc ca được chuyển cấp* (Ngọc) |
+| `Q4` | `W3` không có bước Trưởng ban duyệt | Chưa sửa → `F4` |
+| `Q5` | `E2` chưa có bản ghi | Chưa sửa → `F6` |
+| `Q6` | Ranh giới `A1` / `A2` | Đã xử lý: `A1` → `M1`, `A2` → `M2`, `M4` |
+| `Q7` | Quyết định nên là "Sửa" | Đã xử lý (5.2, memo) |
+| `R1`, `R2`, `R4` | Nối `A#`, ô Can thiệp, SLA | Đã sửa (Diệp) |
+| `R3` | Vòng phản hồi lỗi về mẫu prompt | Đã sửa (3.3, lộ trình có hướng dẫn giọng văn + bài mẫu) |
+| `R5` | `W2` trong pilot | Chưa sửa → `F3` |
+| `R6` | Điều kiện qua mốc dùng `M#` | Chưa sửa → `F2` |
+| `R7` | Luồng mới chậm hơn viết tay | Đã xử lý (`M4`) |
+| `R8` | Nơi lưu dấu vết ca | Đã xử lý (5.1: bảng dấu vết ca, Hà Anh giữ) |
+| `R9` | 4 vs 6 trường brief | Đã xử lý (ghi chú ở `E1`) |
 
-- Quyết định khớp với `Q7` và với ngưỡng trong 5.2.
-- Bước tiếp theo: mỗi việc có **người, hạn, cách kiểm lại**. Có thể lấy luôn cột "Người làm & hạn" của bảng 2.2.
-- Cuối memo có **ghi chú dùng AI**.
+## 4. Kiểm tra liên kết cuối (đã chạy ở vòng này)
 
-## 4. Kiểm tra liên kết cuối cùng (làm lại trước khi nộp)
-
-- [ ] Lần được chuỗi: triệu chứng (1.3) → `E#` → `A#` → bước TO-BE → `M#` → ngưỡng 5.2 → quyết định trong memo, không đứt đoạn.
-- [ ] Mỗi dòng `A#` có ít nhất 1 `M#`; có ≥ 1 chỉ số cấp sản phẩm và ≥ 1 cấp workflow.
-- [ ] Không còn ô "Đang cập nhật" / "bổ sung" nào trong dashboard, memo, `TEAM.md`.
-- [ ] Không có tên người, tên sinh viên, ảnh chụp inbox hay link nội bộ trong repo (fork là Public).
-- [ ] Mã `W#`, `A#`, `E#`, `M#` và định nghĩa "phải sửa lớn" giống nhau ở mọi chỗ.
+- [x] Lần được chuỗi triệu chứng (1.3) → `E1`–`E4` → `A1`/`A2` → bước TO-BE gắn `(A1)`/`(A2)` → `M1`–`M5` → bảng 5.2 → quyết định "Sửa" trong memo.
+- [x] Có chỉ số cấp sản phẩm (`M1`) và cấp workflow (`M2`–`M5`); mỗi `A#` nối ≥ 1 `M#`.
+- [x] Không có số liệu nào được trình bày như đã đo; mọi baseline ghi "chưa đo" + nguồn.
+- [x] Memo có ghi chú sử dụng AI (RULES).
+- [x] Không có tên sinh viên, ảnh chụp inbox, link nội bộ trong repo.
+- [ ] Không còn ô "Đang cập nhật" → còn ở `TEAM.md` (`F1b`).
+- [ ] Mã `W2` và quyết định đối chứng nhất quán ở 1.2, 3.2, 5.1, memo → `F3`, `F4`.
+- [ ] README có link tới dashboard và memo → `F1a`.
+- [ ] Nhóm trưởng mở fork trên GitHub, bấm thử 2 link, rồi nộp **một** link fork lên LMS trước 23:59 (UTC+7).
