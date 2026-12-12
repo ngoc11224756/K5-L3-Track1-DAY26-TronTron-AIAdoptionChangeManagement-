@@ -57,12 +57,12 @@
 
 ### 2.2 Bằng chứng và cách kiểm
 
-| Mã | Phép đo / quan sát | Phạm vi, đơn vị, mẫu số | Trạng thái | Hạn chế |
-|---|---|---|---|---|
-| `E1` | **So bản nháp AI với bản Trưởng ban duyệt.** Với mỗi ca, phân loại lỗi đã sửa: (a) sai/thiếu thông tin sự kiện, (b) thông tin AI tự thêm không có trong brief, (c) sai giọng văn CLB, (d) lỗi trình bày. Ghi thêm brief gốc có đủ 5 trường bắt buộc không (thời gian, địa điểm, link đăng ký, đối tượng, đầu mối liên hệ). | 10–15 ca `W1` gần nhất có dùng AI · đơn vị: ca · mẫu số: số ca có lưu bản nháp AI | **Chưa đo** | Nhiều ca không còn bản nháp AI. Nếu thiếu, thu tiếp 2 tuần tới, yêu cầu người soạn lưu nháp. |
-| `E2` | **Quan sát trọn 1 ca `W1` và 1 ca `W3`** từ lúc nhận yêu cầu đến lúc xong: ghi số lần đổi công cụ, số lần nhập lại thông tin, prompt đã dùng, chỗ phải hỏi lại BTC. | 2 ca · ghi theo bước | **Đã quan sát** (định tính, trong các đợt sự kiện gần đây); **chưa ghi theo mẫu** | 2 ca chỉ minh họa luồng, không dùng để suy ra tỷ lệ. |
-| `E3` | **Đếm ca phải đính chính** (sửa bài sau khi đăng, nhắn lại sinh viên vì trả lời sai), loại trừ ca BTC đổi lịch đột xuất theo quy tắc ở 1.3. | Toàn bộ ca `W1` + `W3` trong đợt sự kiện gần nhất · đơn vị: ca · mẫu số: tổng ca trong đợt | **Chưa đo** | Ca sai qua inbox có thể không được ai ghi nhận; phải rà lại lịch sử tin nhắn Fanpage. |
-| `E4` | **Phỏng vấn ngắn 5 phút** (3 câu: lần gần nhất bỏ AI là vì sao; thường đưa gì vào ChatGPT; nếu có mẫu brief + hướng dẫn giọng văn thì có dùng lại không). | 4–6 người: Trưởng ban, 2–3 thành viên lâu năm, 1–2 CTV mới · chỉ ghi vai trò | **Chưa đo** | Câu trả lời tự khai, dễ lệch theo cách hỏi. Đối chiếu với `E1`, `E2`. |
+| Mã | Phép đo / quan sát | Phạm vi, đơn vị, mẫu số | Trạng thái | Hạn chế | Người làm & hạn |
+|---|---|---|---|---|---|
+| `E1` | **So bản nháp AI với bản Trưởng ban duyệt.** Với mỗi ca, phân loại lỗi đã sửa: (a) sai/thiếu thông tin sự kiện, (b) thông tin AI tự thêm không có trong brief, (c) sai giọng văn CLB, (d) lỗi trình bày. Ghi thêm brief gốc có đủ 4 trường bắt buộc ở Mục 1.2 không (thời gian, địa điểm, link đăng ký, đối tượng). Hai trường thêm trong mẫu brief TO-BE (tiêu đề, người xác nhận nguồn) là trường quy trình, chỉ đo từ khi pilot. | 10–15 ca `W1` gần nhất có dùng AI · đơn vị: ca · mẫu số: số ca có lưu bản nháp AI | **Chưa đo** | Nhiều ca không còn bản nháp AI. Nếu thiếu, thu tiếp 2 tuần tới, yêu cầu người soạn lưu nháp. | Hà Anh · xong trong 2 tuần đầu của mốc 30 ngày |
+| `E2` | **Quan sát trọn 1 ca `W1` và 1 ca `W3`** từ lúc nhận yêu cầu đến lúc xong: ghi số lần đổi công cụ, số lần nhập lại thông tin, prompt đã dùng, chỗ phải hỏi lại BTC. | 2 ca · ghi theo bước | **Đã quan sát** (định tính, trong các đợt sự kiện gần đây); **chưa ghi theo mẫu** | 2 ca chỉ minh họa luồng, không dùng để suy ra tỷ lệ. | Hà Anh · ghi theo mẫu trước khi nộp bài nếu kịp, chậm nhất tuần 1 |
+| `E3` | **Đếm ca phải đính chính** (sửa bài sau khi đăng, nhắn lại sinh viên vì trả lời sai), loại trừ ca BTC đổi lịch đột xuất theo quy tắc ở 1.3. | Toàn bộ ca `W1` + `W3` trong đợt sự kiện gần nhất · đơn vị: ca · mẫu số: tổng ca trong đợt | **Chưa đo** | Ca sai qua inbox có thể không được ai ghi nhận; phải rà lại lịch sử tin nhắn Fanpage. | Hà Anh + Trưởng ban (quyền xem Fanpage) · 2 tuần đầu |
+| `E4` | **Phỏng vấn ngắn 5 phút** (3 câu: lần gần nhất bỏ AI là vì sao; thường đưa gì vào ChatGPT; nếu có mẫu brief + hướng dẫn giọng văn thì có dùng lại không). | 4–6 người: Trưởng ban, 2–3 thành viên lâu năm, 1–2 CTV mới · chỉ ghi vai trò | **Chưa đo** | Câu trả lời tự khai, dễ lệch theo cách hỏi. Đối chiếu với `E1`, `E2`. | Hà Anh · tuần 1 |
 
 ### 2.3 Nguyên nhân gốc (1–2) và cách loại trừ giải thích khác
 
