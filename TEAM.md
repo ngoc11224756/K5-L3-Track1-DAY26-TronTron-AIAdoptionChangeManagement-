@@ -26,9 +26,9 @@ Thêm một mục cho mỗi người trong bảng, kể cả nhóm trưởng. Gh
 
 ### TranThiHaAnh-2A202603887
 
-- **Công việc đã làm:** *(Đang cập nhật)*
-- **Minh chứng:** *(Đang cập nhật)*
-- **Điều đã học:** *(Đang cập nhật)*
+- **Công việc đã làm:** Quét 5 vùng (Sẵn sàng, Workflow, Con người, Tin cậy, Đo lường), đánh dấu từng vùng là có tín hiệu hay chưa đủ dữ liệu. Thiết kế 4 phép kiểm bằng chứng `E1`–`E4` (phạm vi, mẫu số, trạng thái đã/chưa đo, hạn chế). Chốt 2 nguyên nhân gốc `A1`, `A2`, mỗi cái kèm giải thích khác và cách loại trừ. Chọn Mollick + Chuỗi kiểm soát tin cậy, ghi rõ vì sao chưa dùng ADKAR. Điền cột chẩn đoán của Khối A.
+- **Minh chứng:** `report/dashboard-v2.md`, Mục 2 (2.1–2.4) và cột triệu chứng/bằng chứng của `A1`, `A2` trong Khối A.
+- **Điều đã học:** *(Tự điền: ví dụ điều bạn rút ra khi tách triệu chứng "bỏ dùng AI" khỏi nguyên nhân gốc)*
 
 ### HoangMinhDiep-2A202603764
 
