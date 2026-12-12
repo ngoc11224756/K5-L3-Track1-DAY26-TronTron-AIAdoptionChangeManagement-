@@ -1,7 +1,7 @@
 # Dashboard Hành Động v2 · Nhóm TronTron
 
 **Tình huống:** Ứng dụng ChatGPT trong vận hành nội dung của Ban Truyền thông CLB sinh viên.  
-**Phụ trách tổng hợp:** Phạm Thị Hồng Ngọc (Nhóm trưởng) · **Cập nhật lần đầu:** Khóa phạm vi (Nhiệm vụ 1).
+**Phụ trách tổng hợp:** Phạm Thị Hồng Ngọc (Nhóm trưởng) · **Cập nhật cuối:** 12/12/2026.
 
 ---
 
@@ -28,11 +28,13 @@
 | **Đầu ra & điểm kết thúc** | Bài đăng hoàn chỉnh đúng thông tin, được Trưởng ban duyệt và lên lịch đăng | Bản tóm tắt họp có đủ quyết định + danh sách đầu việc (ai làm, hạn nào) gửi lên nhóm | Câu trả lời chính xác, đúng giọng văn đã gửi cho sinh viên (không phát sinh hỏi lại do sai thông tin) |
 | **Ngoài phạm vi** | Bài xử lý khủng hoảng truyền thông, thông báo kỷ luật/tài chính chính thức từ nhà trường | Họp nội bộ mang tính nhân sự/kỷ luật nhạy cảm | Khiếu nại gay gắt, yêu cầu hợp tác tài trợ, vấn đề liên quan đến khoa/trường (chuyển cấp ngay lên Trưởng ban/Chủ nhiệm) |
 
+*Lưu ý: `W2` là workflow đối chứng, giữ nguyên luồng hiện tại trong giai đoạn pilot (ngày 0–60) để so sánh tác động của can thiệp trên `W1` và `W3` (xem `M5` ở Mục 5.1).*
+
 ### 1.3 Triệu chứng quan sát được và đơn vị quan sát
 
-- **Triệu chứng quan sát được:** Tại bước soạn nháp và duyệt đầu ra của `W1` (soạn bài sự kiện) và `W3` (trả lời inbox), dù thành viên Ban Truyền thông có mở ChatGPT để tạo bản nháp, Trưởng ban vẫn phải sửa lại phần lớn nội dung do sai giọng văn CLB, thiếu chi tiết bắt buộc hoặc tự suy diễn thông tin; hệ quả là nhiều thành viên bỏ qua AI và quay lại tự viết tay hoặc copy mẫu cũ.
+- **Triệu chứng quan sát được:** Tại bước soạn nháp và duyệt đầu ra của `W1` (soạn bài sự kiện) và bước soạn phản hồi của `W3` (trả lời inbox), dù thành viên Ban Truyền thông có mở ChatGPT để tạo bản nháp, nội dung vẫn thường phải sửa lớn do sai giọng văn CLB, thiếu chi tiết bắt buộc hoặc tự suy diễn thông tin; hệ quả là nhiều thành viên bỏ qua AI và quay lại tự viết tay hoặc copy mẫu cũ. *"Phải sửa lớn"* được định nghĩa ở Mục 5.1. Với `W3`, lỗi được phát hiện khi Trưởng ban rà lại inbox hoặc khi sinh viên hỏi lại do thông tin chưa khớp.
 - **Trạng thái dữ liệu hiện tại:** *Chưa đo định lượng chính thức* (dựa trên quan sát trực tiếp trong các đợt chạy sự kiện gần đây). Dự kiến kiểm tra bằng cách thu mẫu **10–15 ca gần nhất** (so sánh bản nháp AI với bản duyệt cuối và đếm tỷ lệ ca bỏ bước dùng AI).
-- **Đơn vị quan sát:** **1 ca nội dung** = 1 bài đăng (`W1`), 1 biên bản họp (`W2`), hoặc 1 lượt hội thoại hỏi đáp hoàn chỉnh (`W3`).
+- **Đơn vị quan sát:** **1 ca nội dung** = 1 bài đăng (`W1`), 1 biên bản họp (`W2`), hoặc 1 lượt hội thoại hỏi đáp hoàn chỉnh (`W3`). Với `W3`, một ca kết thúc khi đã gửi trả lời và sinh viên không hỏi lại cùng thông tin trong 48 giờ, hoặc khi ca được chuyển cấp.
 - **Quy tắc đưa vào / loại ra:**
   - *Đưa vào:* Các bài truyền thông thường kỳ (`W1`), biên bản họp tuần (`W2`) và câu hỏi sự kiện chuẩn (`W3`).
   - *Loại ra / tách riêng:* Ca tạo trùng không tính 2 lần; ca phải sửa sau khi đăng do BTC đổi lịch đột xuất (không phải lỗi soạn thảo/AI) được tách riêng; ca ngoài phạm vi (chuyển cấp) không tính vào tỷ lệ xử lý bằng AI.

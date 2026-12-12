@@ -20,9 +20,12 @@ Thêm một mục cho mỗi người trong bảng, kể cả nhóm trưởng. Gh
 
 ### PhamThiHongNgoc-2A202603602
 
-- **Công việc đã làm:** Khởi tạo phân công nhóm, cập nhật `TEAM.md` và điều phối tiến độ nhóm. *(Sẽ bổ sung chi tiết sau khi hoàn thành sản phẩm)*
-- **Minh chứng:** `TEAM.md`
-- **Điều đã học:** *(Đang cập nhật)*
+- **Công việc đã làm:** Fork repo và thiết lập cấu trúc làm việc chung; phân công 4 vai trò và điều phối tiến độ nhóm theo mốc 120 phút; chủ trì khóa phạm vi (chọn 1 công cụ AI, 1 nhóm người dùng, 3 workflow `W1`–`W3`, triệu chứng, đơn vị quan sát và quy tắc loại trừ) và khởi tạo khung `report/dashboard-v2.md`; rà soát lại phần Phạm vi theo phản biện QA (`F4`, `Q3`) để nối khớp với Mục 5.1 và vai trò đối chứng của `W2`; cập nhật liên kết sản phẩm ở `README.md` và kiểm tra hồ sơ trước khi nộp.
+- **Minh chứng:** `TEAM.md`, `README.md`, `report/dashboard-v2.md` (Mục 1.1–1.3), lịch sử commit trên nhánh `main` (`ecc7917`, `4d68851` và commit hoàn thiện hồ sơ).
+- **Điều đã học:**
+  - Khóa phạm vi hẹp ngay từ đầu (1 công cụ, 1 nhóm người dùng, 3 workflow có điểm bắt đầu/kết thúc riêng) quyết định chất lượng toàn bài; nếu để phạm vi quá rộng, các bước chẩn đoán và đo lường phía sau sẽ bị loãng và không thể đo lại.
+  - Mô tả triệu chứng không chỉ dừng ở lời kể cảm tính ("sửa phần lớn") mà phải gắn với đơn vị quan sát, điều kiện kết thúc ca (như mốc 48 giờ với `W3`) và khớp chặt với định nghĩa chỉ số ở Khối B.
+  - Phản biện chéo giữa các vai trò (Điều phối – QA – Workflow – Đo lường) giúp phát hiện sớm các điểm lệch giữa các phần (như vai trò đối chứng của `W2` hay bước duyệt ở `W3`) trước khi chốt quyết định.
 
 ### TranThiHaAnh-2A202603887
 

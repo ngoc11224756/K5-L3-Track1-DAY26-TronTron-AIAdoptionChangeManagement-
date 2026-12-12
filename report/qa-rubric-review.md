@@ -29,9 +29,9 @@
 
 | Mã | Việc | Người | Trạng thái |
 |---|---|---|---|
-| `F1a` | `README.md` của fork vẫn là README đề bài. Thêm link tới `report/dashboard-v2.md` và `report/decision-memo.md` ở đầu tệp (SUBMISSION mục 2). | Ngọc | ☐ |
-| `F1b` | `TEAM.md`: "Điều đã học" của **Ngọc** và **Diệp** còn "Đang cập nhật". "Công việc đã làm" của Ngọc còn câu "Sẽ bổ sung chi tiết". Mục của Diệp còn ghi "chờ đối chiếu với bằng chứng chẩn đoán và ngưỡng đo", trong khi việc này đã làm xong (sửa `R1`, `R2`, `R4`). | Ngọc, Diệp | ☐ |
-| `F1c` | Dòng đầu dashboard "Cập nhật lần đầu: Khóa phạm vi (Nhiệm vụ 1)" → đổi thành ngày cập nhật cuối, ví dụ *Cập nhật cuối: 12/12/2026*. | Ngọc | ☐ |
+| `F1a` | `README.md` của fork vẫn là README đề bài. Thêm link tới `report/dashboard-v2.md` và `report/decision-memo.md` ở đầu tệp (SUBMISSION mục 2). | Ngọc | ☑ |
+| `F1b` | `TEAM.md`: "Điều đã học" của **Ngọc** và **Diệp** còn "Đang cập nhật". "Công việc đã làm" của Ngọc còn câu "Sẽ bổ sung chi tiết". Mục của Diệp còn ghi "chờ đối chiếu với bằng chứng chẩn đoán và ngưỡng đo", trong khi việc này đã làm xong (sửa `R1`, `R2`, `R4`). | Ngọc (☑), Diệp (☐) | Đang dở (chờ Diệp) |
+| `F1c` | Dòng đầu dashboard "Cập nhật lần đầu: Khóa phạm vi (Nhiệm vụ 1)" → đổi thành ngày cập nhật cuối, ví dụ *Cập nhật cuối: 12/12/2026*. | Ngọc | ☑ |
 
 ### Nội dung: ảnh hưởng điểm
 
@@ -39,7 +39,7 @@
 |---|---|---|---|---|
 | `F2` | 3.4 + câu in nghiêng cuối Mục 3 | Điều kiện qua mốc 60/90 chưa trỏ tới `M#`; câu "sẽ được nối với `M#` sau khi Nhài hoàn tất Khối B" đã lỗi thời. | Mốc 60: *đạt nhánh "Tiếp tục" ngày 60 ở bảng 5.2 (`M2` ≤ baseline, 0 ca nghiêm trọng, `M1` ≥ 60%, `M3` ≥ 70%, `M4` ≤ baseline)*. Mốc 90: *đạt nhánh "Tiếp tục" ngày 90 ở 5.2*. "Phạm vi pilot nhỏ" → *`W1` + `W3` của 1 đợt sự kiện*. Thay câu in nghiêng bằng: *Ngưỡng và quy tắc quyết định: xem 5.1–5.2.* | Diệp |
 | `F3` | 3.2 · dòng `W2` | Nhóm đã chọn `W2` làm đối chứng (`M5`, memo), nhưng 3.2 vẫn thiết kế TO-BE mới cho `W2`. Đổi luồng `W2` trong pilot thì mất mốc so sánh, và memo không khớp dashboard. | Thêm vào đầu ô TO-BE `W2`: *Trong pilot (ngày 0–60) `W2` giữ nguyên luồng hiện tại để làm đối chứng (`M5`), chỉ áp quy tắc khử định danh. Luồng dưới đây chỉ áp dụng từ ngày 61–90 nếu quyết định duy trì.* | Diệp |
-| `F4` | 1.3 · triệu chứng | (1) "phần lớn nội dung" chưa nối với định nghĩa đo; (2) `W3` không có Trưởng ban duyệt từng tin. | Thêm cuối câu triệu chứng: *"Phải sửa lớn" được định nghĩa ở 5.1. Với `W3`, lỗi được phát hiện khi Trưởng ban rà lại inbox hoặc khi sinh viên hỏi lại.* Thêm vào 1.2 một dòng: *`W2` là workflow đối chứng, giữ nguyên luồng trong pilot.* | Ngọc |
+| `F4` | 1.3 · triệu chứng | (1) "phần lớn nội dung" chưa nối với định nghĩa đo; (2) `W3` không có Trưởng ban duyệt từng tin. | Thêm cuối câu triệu chứng: *"Phải sửa lớn" được định nghĩa ở 5.1. Với `W3`, lỗi được phát hiện khi Trưởng ban rà lại inbox hoặc khi sinh viên hỏi lại.* Thêm vào 1.2 một dòng: *`W2` là workflow đối chứng, giữ nguyên luồng trong pilot.* | Ngọc · **Đã sửa** (kèm `Q3` mốc 48 giờ kết thúc ca `W3`) |
 | `F5` | 5.1 · `M5` | Ghi "theo `Q1`": mã này chỉ có trong tệp rà soát, xóa tệp rà soát thì người chấm không hiểu. | Đổi "(`W2` giữ nguyên luồng trong pilot, theo `Q1`)" thành "(`W2` giữ nguyên luồng trong pilot, xem 1.2)". | Nhài · **Đã sửa:** bỏ mã `Q1`, câu ở `M5` tự giải thích, không phụ thuộc tệp rà soát. |
 | `F6` | 2.2 · `E2` | Hai nguyên nhân cùng dựa vào `E2` "đã quan sát" nhưng không có bản ghi. Đây là chỗ dễ mất 6 điểm nhất. | Thêm ngay dưới bảng 2.2 hai ghi chép ngắn đã ẩn danh, 3–4 dòng mỗi ca, theo **ca thật** nhóm đã thấy: *Ca `W1`: brief thiếu …; prompt đưa vào …; Trưởng ban sửa … (loại a/b/c).* *Ca `W3`: …* **Không được dựng ca giả.** Không nhớ đủ chi tiết thì đổi trạng thái `E2` thành "Đã quan sát, chưa có bản ghi" và giữ `A1`/`A2` ở mức giả thuyết có kế hoạch kiểm. | Hà Anh · **Đã sửa (cách 2):** `E2` = "Đã quan sát, chưa có bản ghi"; `A1`, `A2` ghi là giả thuyết, có tiêu chí xác nhận/bác bỏ (2.3); mốc ngày 30 thêm điều kiện `E1`/`E3` không bác bỏ; memo cập nhật theo. |
 
@@ -47,10 +47,10 @@
 
 | Mã | Nội dung | Trạng thái |
 |---|---|---|
-| `Q1` | Vai trò `W2` | Đã chốt (đối chứng, `M5`). Còn lệch ở 3.2 và 1.2 → `F3`, `F4` |
-| `Q2` | Định nghĩa "phải sửa lớn" | Đã có ở 5.1; 1.3 chưa dẫn tới → `F4` |
-| `Q3` | Khi nào ca `W3` hoàn tất | **Chưa sửa.** Có thể thêm vào 1.3: *ca `W3` kết thúc khi đã gửi trả lời và sinh viên không hỏi lại cùng thông tin trong 48 giờ, hoặc ca được chuyển cấp* (Ngọc) |
-| `Q4` | `W3` không có bước Trưởng ban duyệt | Chưa sửa → `F4` |
+| `Q1` | Vai trò `W2` | Đã chốt (đối chứng, `M5`). Đã cập nhật 1.2 (`F4`); còn lệch ở 3.2 → `F3` (Diệp) |
+| `Q2` | Định nghĩa "phải sửa lớn" | Đã sửa (`F4` nối 1.3 sang 5.1) |
+| `Q3` | Khi nào ca `W3` hoàn tất | Đã sửa (thêm mốc 48 giờ / chuyển cấp vào 1.3) |
+| `Q4` | `W3` không có bước Trưởng ban duyệt | Đã sửa (`F4`) |
 | `Q5` | `E2` chưa có bản ghi | Đã xử lý theo cách 2 (`F6`) |
 | `Q6` | Ranh giới `A1` / `A2` | Đã xử lý: `A1` → `M1`, `A2` → `M2`, `M4` |
 | `Q7` | Quyết định nên là "Sửa" | Đã xử lý (5.2, memo) |
@@ -69,7 +69,7 @@
 - [x] Không có số liệu nào được trình bày như đã đo; mọi baseline ghi "chưa đo" + nguồn.
 - [x] Memo có ghi chú sử dụng AI (RULES).
 - [x] Không có tên sinh viên, ảnh chụp inbox, link nội bộ trong repo.
-- [ ] Không còn ô "Đang cập nhật" → còn ở `TEAM.md` (`F1b`).
-- [ ] Mã `W2` và quyết định đối chứng nhất quán ở 1.2, 3.2, 5.1, memo → `F3`, `F4`.
-- [ ] README có link tới dashboard và memo → `F1a`.
+- [ ] Không còn ô "Đang cập nhật" → Ngọc đã xong; còn Diệp ở `TEAM.md` (`F1b`).
+- [ ] Mã `W2` và quyết định đối chứng nhất quán ở 1.2, 3.2, 5.1, memo → 1.2 đã xong (`F4`); còn 3.2 (`F3`, Diệp).
+- [x] README có link tới dashboard và memo (`F1a`).
 - [ ] Nhóm trưởng mở fork trên GitHub, bấm thử 2 link, rồi nộp **một** link fork lên LMS trước 23:59 (UTC+7).
