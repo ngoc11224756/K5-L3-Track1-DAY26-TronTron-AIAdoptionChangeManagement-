@@ -42,6 +42,6 @@ Thêm một mục cho mỗi người trong bảng, kể cả nhóm trưởng. Gh
 
 ### PhungThiNhai-2A202603725
 
-- **Công việc đã làm:** *(Đang cập nhật)*
-- **Minh chứng:** *(Đang cập nhật)*
+- **Công việc đã làm:** Thiết kế Khối B gồm 5 chỉ số: `M1` cấp sản phẩm; `M2`–`M4` cấp workflow, trong đó `M2` là chỉ số rủi ro ưu tiên cao nhất và `M4` chặn trường hợp luồng mới chậm hơn viết tay; `M5` là đối chứng `W2`. Mỗi chỉ số có công thức, baseline (chưa đo, lấy từ `E#`), ngưỡng tạm, owner và hành động khi xấu. Viết quy tắc Tiếp tục/Sửa/Dừng cho mốc 30–60–90, thứ tự ưu tiên khi chỉ số trái chiều và điều kiện dừng ngay. Nối cột `M#` cho `A1`, `A2`. Soạn `report/decision-memo.md` khớp với dashboard.
+- **Minh chứng:** `report/dashboard-v2.md` (Mục 5.1, 5.2, cột chỉ số ở Khối A), `report/decision-memo.md`
 - **Điều đã học:** *(Đang cập nhật)*
