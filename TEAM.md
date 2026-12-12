@@ -36,9 +36,12 @@ Thêm một mục cho mỗi người trong bảng, kể cả nhóm trưởng. Gh
 
 ### HoangMinhDiep-2A202603764
 
-- **Công việc đã làm:** Thiết kế đề xuất AS-IS/TO-BE cho W1–W3, phân công người–AI, kiểm soát và bàn giao; xây dựng lộ trình 30–60–90 ngày. Bản đề xuất chờ đối chiếu với bằng chứng chẩn đoán và ngưỡng đo của nhóm.
+- **Công việc đã làm:** Thiết kế đề xuất AS-IS/TO-BE cho W1–W3, phân công rõ việc Just Me/Delegated, kiểm soát trước–trong–sau, tuyến chuyển cấp và đường lui. Hoàn thiện lộ trình 30–60–90 ngày, phạm vi pilot W1 + W3, quy tắc SLA 24/12 giờ và điều kiện tiếp tục/sửa/dừng theo mã M1–M4. Cập nhật Khối A để nối can thiệp với nguyên nhân A1/A2.
 - **Minh chứng:** `report/dashboard-v2.md` (Mục 3)
-- **Điều đã học:** *(Đang cập nhật)*
+- **Điều đã học:**
+  - Thiết kế can thiệp chỉ có ích khi chỉ ra thay đổi tại bước nào, ai làm và điều kiện hoàn thành; nếu không nối với nguyên nhân thì đó là việc bổ sung, không phải giải pháp.
+  - Cách AI hỗ trợ phải tách khỏi người duyệt đầu ra cuối. Với nội dung liên quan sinh viên, việc AI tạo nháp không được thay người nhận quyết định, người xác minh hoặc quyền chuyển cấp.
+  - Lộ trình cần quy định rõ dữ liệu, người phụ trách, điều kiện qua mốc và cách quay về thủ công; deadline nộp bài không phải deadline triển khai pilot.
 
 ### PhungThiNhai-2A202603725
 
